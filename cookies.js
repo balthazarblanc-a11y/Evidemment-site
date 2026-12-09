@@ -15,6 +15,7 @@ c.textContent='#ev-ck{position:fixed;left:clamp(12px,2vw,24px);right:clamp(12px,
 +'#ev-ck .r{display:flex;flex-wrap:wrap;gap:12px}'
 +'#ev-ck button{min-height:46px;padding:0 26px;border-radius:999px;border:2px solid #FFFFFF;font:700 12px/1.1 "Hanken Grotesk",Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}'
 +'#ev-ck .a{background:#FFFFFF;color:#03224C}#ev-ck .n{background:transparent;color:#FFFFFF}'
++'@media(max-width:600px){#ev-ck{left:8px;right:8px;bottom:8px;padding:12px 14px;gap:10px;border-width:1.5px;border-radius:16px;font-size:12px;line-height:1.4;box-shadow:0 4px 0 rgba(0,0,0,.35)}#ev-ck .t{display:none}#ev-ck .r{gap:8px}#ev-ck button{min-height:40px;padding:0 18px;font-size:11px;flex:1}}'
 +'#ev-ck button:focus-visible,#ev-ck a:focus-visible{outline:3px solid #FFFFFF;outline-offset:3px}';
 doc.head.appendChild(c);}
 function close(){if(box&&box.parentNode)box.parentNode.removeChild(box);box=null;}
